@@ -1,0 +1,73 @@
+<style>
+
+.nav-link {
+color: #fff;
+font-size: 20px;
+font-family: Comic sans MS
+}
+.dropdown-item{
+color: red;
+font-size: 20px;
+font-family: Comic sans MS
+}
+.image{
+    width: 80px;
+    height: 60px;
+    border-radius: 30%;
+}
+
+</style>
+
+
+<nav class="navbar navbar-expand-lg bg-primary" >
+  <div class="container-fluid">
+  <a href="/MapMyService/jsp/index.jsp"><img src="/MapMyService/images/logo1.jpg" class="image" alt="..."></a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          
+    <!-- <img alt="Logo" src="/MapMyService/images/logo1.jpg" style="width: 50px; height: 50px; border-radius: 30%">
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button> -->
+    
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="/MapMyService/jsp/index.jsp">
+          <i class="fa-solid fa-house" style="color: #fff;"></i> 
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/MapMyService/jsp/about_us.jsp">AboutUs</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/MapMyService/jsp/contact.jsp">ContactUs</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Registration
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="/MapMyService/vendor/vendor_registration.jsp">Vendor</a></li>
+            <li><a class="dropdown-item" href="/MapMyService/user/user_registration.jsp">User</a></li>
+          </ul>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Login
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="/MapMyService/admin/admin_login.jsp">Admin</a></li>
+            <li><a class="dropdown-item" href="/MapMyService/vendor/vendor_login.jsp">Vendor</a></li>
+            <li><a class="dropdown-item" href="/MapMyService/user/user_login.jsp">User</a></li>
+          </ul>
+        </li>
+      </ul>
+      <!-- <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form> -->
+    </div>
+  </div>
+</nav>
